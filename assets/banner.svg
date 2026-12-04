@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Certificações e badges digitais de Bruno Delmondes</title>
+<desc id="desc">Competências digitais e inteligência artificial. Formação complementar de 84 horas em destaque.</desc>
+<rect width="1200" height="300" rx="20" fill="#0d1117"/>
+<rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#30363d" stroke-width="2"/>
+<path d="M48 52H1152" stroke="#30363d"/>
+<circle cx="52" cy="28" r="5" fill="#58a6ff"/><circle cx="72" cy="28" r="5" fill="#7ee787"/><circle cx="92" cy="28" r="5" fill="#d2a8ff"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="48" y="100" font-size="17" fill="#8b949e" letter-spacing="3">BRUNO DELMONDES</text>
+<text x="48" y="157" font-size="40" font-weight="700" fill="#f0f6fc">Certificações e badges digitais</text>
+<text x="48" y="203" font-size="22" fill="#8b949e">Competências digitais e inteligência artificial</text>
+<rect x="48" y="235" width="240" height="34" rx="8" fill="#161b22" stroke="#30363d"/>
+<text x="64" y="258" font-size="17" fill="#7ee787">Formação complementar</text>
+<rect x="1000" y="90" width="150" height="150" rx="16" fill="#161b22" stroke="#30363d"/>
+<text x="1075" y="156" text-anchor="middle" font-size="49" font-weight="700" fill="#58a6ff">84h</text>
+<text x="1075" y="191" text-anchor="middle" font-size="16" fill="#c9d1d9">EM DESTAQUE</text>
+</g></svg>
