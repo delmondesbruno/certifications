@@ -1,8 +1,8 @@
-![Certificações e badges digitais de Bruno Delmondes](./assets/banner.svg)
+![Certificações e medalhas digitais de Bruno Delmondes](./assets/banner.svg)
 
-# Certificações e badges digitais
+# Certificações e medalhas digitais
 
-Registro da formação complementar de [Bruno Delmondes](https://github.com/delmondesbruno) em programação, competências digitais, inteligência artificial e responsabilidade no uso da tecnologia.
+Reuni aqui os certificados e as medalhas digitais que acompanham meus estudos em programação, competências digitais e inteligência artificial.
 
 ## Destaque em inteligência artificial
 
@@ -16,9 +16,9 @@ Disciplina de nivelamento sobre fundamentos, funcionamento e aplicações ética
 
 > A carga de 84 horas e o título acima constam no PDF. Na consulta de 04/12/2026, o portal confirmou “Certificado válido”, mas exibiu “Cruzeiro HUB” e “0 horas”. Esses dados do portal divergem do documento.
 
-## Badges digitais de IA
+## Medalhas digitais de IA
 
-Emitidas pela Universidade Cruzeiro do Sul em **04/12/2026**. Cada badge registra **4 horas** e validade **“Não Expira”**.
+Emitidas pela Universidade Cruzeiro do Sul em **04/12/2026**. Cada medalha registra **4 horas** e validade **“Não Expira”**.
 
 | Título oficial | Temas | Comprovante | Validação oficial |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Emitidas pela Universidade Cruzeiro do Sul em **04/12/2026**. Cada badge registr
 | Explorador do Universo Digital e IA | Pensamento computacional, algoritmos e computação em nuvem | [PDF](./badges/universo-digital-e-ia.pdf) | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/f68f499b-0c10-45fb-a724-7a0b2b35103e) |
 | Especialista em Estratégia e Ética Digital | Vieses, checagem de fatos e aprendizagem contínua | [PDF](./badges/estrategia-e-etica-digital.pdf) | [Consultar](https://www3.cruzeirodosulvirtual.com.br/badges/exibir/03a9d306-82da-438d-91c0-7336cb5a2c70) |
 
-Os nomes são títulos de badges digitais de aprendizagem. Expressões como “Mestre”, “Arquiteto” e “Especialista” não representam grau acadêmico, habilitação ou cargo profissional. As cargas das badges são apresentadas separadamente da disciplina de 84 horas, sem somá-las como formação adicional independente.
+Os nomes são títulos de medalhas digitais de aprendizagem. Expressões como “Mestre”, “Arquiteto” e “Especialista” não representam grau acadêmico, habilitação ou cargo profissional. As cargas das medalhas são apresentadas separadamente da disciplina de 84 horas, sem somá-las como formação adicional independente.
 
 ## Programação
 
